@@ -3,7 +3,8 @@ services:
     name: openmrs
     env: docker
     plan: free
-    dockerImage: openmrs/openmrs-platform:2.6.0
+    image:
+      url: openmrs/openmrs-platform:2.6.0
     envVars:
       - key: DB_HOST
         value: mysql
@@ -19,7 +20,8 @@ services:
     name: mysql
     env: docker
     plan: free
-    dockerImage: mysql:5.7
+    image:
+      url: mysql:5.7
     envVars:
       - key: MYSQL_DATABASE
         value: openmrs
